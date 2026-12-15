@@ -22,7 +22,7 @@ como mensaje de WhatsApp, y el costo de envío se confirma en ese chat.
 
 CÓMO PUBLICARLA EN INTERNET (gratis)
 Ya está publicada con GitHub Pages en:
-  https://leguerreo15-star.github.io/67/sitio/
+  https://leguerreo15-star.github.io/mariscos/sitio/
 Abre en cualquier teléfono, también en iPhone, y no depende de Claude.
 Cada cambio que se sube al repositorio de GitHub se publica solo en uno o dos minutos.
 Si algún día la quieres en otra dirección:
@@ -81,7 +81,7 @@ DATOS QUE HAY QUE CONFIRMAR ANTES DE PUBLICAR
   (facebook.com/...), busca  facebook.com/search  y reemplaza ese enlace.
 - Horario: no lo pusimos porque no lo tenemos; escríbelo en CONFIGURACIÓN.
 - Vista previa al compartir el enlace: la foto ya apunta a la página de GitHub Pages
-    <meta property="og:image" content="https://leguerreo15-star.github.io/67/sitio/img/mojarras.jpg">
+    <meta property="og:image" content="https://leguerreo15-star.github.io/mariscos/sitio/img/mojarras.jpg">
   Si la publicas en otra dirección, cambia esa línea por la dirección nueva de la foto.
 
 
@@ -95,5 +95,5 @@ ARCHIVOS PARA MANDAR (se abren sin Claude y sin instalar nada)
   Copia solo para ver: Chrome y Edge no dejan usar el carrito en estos archivos.
   Se abre en Chrome o Edge de computadora; en iPhone y en casi todos los Android no abre.
 Para que cualquiera la abra desde su celular con todo funcionando, también en iPhone,
-manda mejor el enlace:  https://leguerreo15-star.github.io/67/sitio/
+manda mejor el enlace:  https://leguerreo15-star.github.io/mariscos/sitio/
 Para hacer cambios, usa siempre esta carpeta.
