@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mariscos Torres Suc. Caudillos</title>
+<meta name="claude:search" content="Sitio web de la marisquería Mariscos Torres Suc. Caudillos en Aguascalientes, con menú digital, buscador, categorías y carrito de compra. El cliente agrega platillos, elige a domicilio, para recoger o comer aquí, escribe sus datos y forma de pago, y con los datos completos envía el pedido por WhatsApp o lo copia para pegarlo; si el teléfono no puede usar el carrito, un aviso indica pedir por WhatsApp o llamar. Arriba, un botón descarga la página completa en un solo archivo HTML. Diseño azul marino, turquesa, blanco y coral con fotos reales de los platillos.">
+<meta name="description" content="Mariscos Torres Suc. Caudillos, Aguascalientes. El auténtico sabor del mar desde 2013: ceviches, aguachiles, cócteles, tostadas, camarones, mojarra y más. Pide a domicilio, para recoger o para comer aquí por WhatsApp.">
+<meta name="theme-color" content="#0a1f42">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Mariscos Torres Suc. Caudillos">
+<meta property="og:title" content="Mariscos Torres Suc. Caudillos">
+<meta property="og:description" content="El auténtico sabor del mar desde 2013. Menú con precios y pedidos por WhatsApp. Caudillos 139, Jardines de Casa Nueva, Aguascalientes.">
+<meta property="og:image" content="https://leguerreo15-star.github.io/67/sitio/img/mojarras.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='24' fill='%230a1f42'/%3E%3Cg fill='none' stroke='%2317b3ad' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='24' cy='11' r='3.6'/%3E%3Cpath d='M24 14.6V39M17 20.5h14M10 27c1.4 7.6 7 12 14 12s12.6-4.4 14-12'/%3E%3C/g%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Mariscos Torres Suc. Caudillos","description":"Restaurante de mariscos con sabor, servicio y calidad desde 2013.","servesCuisine":["Mariscos","Pescados"],"foundingDate":"2013","telephone":"+52 449 624 1941","address":{"@type":"PostalAddress","streetAddress":"Caudillos 139, Jardines de Casa Nueva","addressLocality":"Aguascalientes","addressRegion":"Ags.","postalCode":"20140","addressCountry":"MX"}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Allura&family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap">
+<style>
+/* VOICE: friendly seaside fonda, appetizing and trustworthy, plain Mexican Spanish
+   IDEA: the restaurant's own laminated menu: navy pill headers on a white card
+   PICTURE: a pile of polaroids of their real dishes on a navy sea, coral "desde 2013" seal
+   COLOUR and TYPE: navy, turquoise, white, coral from the menu's crab; Fredoka titles, Nunito text, Allura wordmark
+   LAYOUT: sticky header, hero, kitchen favourites, kilo promo, menu with search and chips, place, visit, opinion; order drawer */
+/* Colores con valores simples (sin light-dark()) para que también se vean bien en iPhone y Android viejitos */
+:root{color-scheme:light;--bg:#fff;--ink:#0d2242;--mut:#4a5f7c;--card:#f1f6fb;--line:#d6e2ee;--navy:#12305e;--deep:#0a1f42;--teal:#17b3ad;--tink:#08746f;--coral:#ff5d4f;--cink:#cf3427;--wa:#13854a;--sel:#dcf4f2}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#06142a;--ink:#e8f1fb;--mut:#a6bad4;--card:#0c2142;--line:#1f3c63;--tink:#53d8d1;--cink:#ff8a80;--sel:#0b3a45}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#06142a;--ink:#e8f1fb;--mut:#a6bad4;--card:#0c2142;--line:#1f3c63;--tink:#53d8d1;--cink:#ff8a80;--sel:#0b3a45}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:124px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;line-height:1.05;margin:0;text-wrap:balance}h2{font-size:30px;font-size:clamp(30px,5vw,44px);font-weight:700}
+a{color:var(--tink)}p{margin:0}.mut{color:var(--mut)}.small{font-size:14px}
+.band{padding:32px 16px;padding:clamp(32px,5vw,72px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;border:2px solid transparent;font:800 16px/1.1 Nunito,sans-serif;text-decoration:none;cursor:pointer;text-align:center}
+.btn svg{width:20px;height:20px;flex:none}.b-white{background:#fff;color:var(--navy)}.b-coral{background:var(--coral);color:#fff}.b-line{border-color:#ffffff99;color:#fff;background:transparent}.b-wa{background:var(--wa);color:#fff}.b-ghost{background:transparent;border-color:var(--line);color:var(--ink)}.wide{width:100%}
+button,input,select,textarea{font:inherit;color:inherit}:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<noscript><style>.nojs{background:#ff5d4f;color:#fff;padding:14px max(5vw,16px);font-weight:800;text-align:center;font-size:17px}.nojs a{color:#fff}.chipsbar,.cartbtn,#orderNow,.search,#opForm .stars,#opForm .fld{display:none!important}</style><div class="nojs">Desde esta vista no se puede usar el carrito. Pide directo por WhatsApp: <a href="https://wa.me/5214492232765?text=Hola%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener">449 223 2765</a> · Teléfono: <a href="tel:+524496241941">449 624 1941</a></div></noscript>
+<div class="jsfail" role="alert">Desde esta vista no se puede usar el carrito. Pide directo por WhatsApp: <a href="https://wa.me/5214492232765?text=Hola%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener">449 223 2765</a> · Teléfono: <a href="tel:+524496241941">449 624 1941</a></div>
+
+<style>
+.dlbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 14px;padding:10px max(5vw,16px);background:var(--teal);color:#06213d;font-weight:800;text-align:center}
+.dlbar .btn{background:var(--deep);color:#fff;min-height:44px;padding:0 20px}.dlbar small{flex-basis:100%;font-size:14px;font-weight:700}
+</style>
+<div class="dlbar" id="dlBar" hidden>
+  <span>Tu página en un solo archivo, para guardarla o mandarla</span>
+  <button class="btn" type="button" id="dlBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"/></svg>Descargar página</button>
+  <small id="dlMsg" role="status" hidden></small>
+</div>
+
+<style>
+.top{position:-webkit-sticky;position:sticky;top:0;z-index:30;background:var(--deep);color:#fff;box-shadow:0 1px 0 #ffffff1f}
+.top .wrap{display:flex;align-items:center;gap:10px;padding:8px max(5vw,16px);min-height:64px;max-width:calc(1240px + 10vw)}
+.logo{display:flex;align-items:center;gap:8px;color:#fff;text-decoration:none;margin-right:auto;overflow:hidden}
+.logo svg{width:36px;height:36px;color:var(--teal);flex:none}.logo span{overflow:hidden}.logo b{display:block;font:400 31px/0.9 Allura,cursive;white-space:nowrap}
+.logo small{display:block;font:700 12px/1.2 Nunito,sans-serif;color:#b8d0ea;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nav{display:flex;gap:2px}.nav a{color:#fff;text-decoration:none;font-weight:700;padding:12px;border-radius:10px}.nav a:hover{background:#ffffff17}
+.cartbtn{display:flex;flex:none;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:0;border-radius:999px;background:var(--coral);color:#fff;font-weight:800;cursor:pointer;white-space:nowrap}
+.cartbtn svg{width:22px;height:22px}.cartbtn .n{min-width:24px;height:24px;padding:0 6px;border-radius:999px;background:#fff;color:#c4352a;display:grid;place-items:center;font-size:13px}
+@media(max-width:760px){.nav{display:none}}
+@media(max-width:480px){.logo small .ext{display:none}.logo b{font-size:28px}.cartbtn{padding:0 12px;gap:6px}}
+@media(max-width:404px){.cartbtn .lbl{display:none}}
+@media(max-width:380px){.logo svg{width:30px;height:30px}}
+@media(max-width:340px){.logo b{font-size:24px}}
+@media(max-width:300px){.logo b{font-size:21px}.logo svg{width:26px;height:26px}.cartbtn{padding:0 10px}}
+</style>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#inicio" aria-label="Mariscos Torres, inicio">
+    <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="8.5" r="4"/><path d="M24 12.5V42M16 19.5h16M7 27c1.5 9.5 8.5 15 17 15s15.5-5.5 17-15"/><path d="M4 30.5 7 27l3.8 2.6M44 30.5 41 27l-3.8 2.6"/></svg>
+    <span><b>Mariscos Torres</b><small><span class="ext">Pescados y mariscos · </span>Suc. Caudillos</small></span>
+  </a>
+  <nav class="nav" aria-label="Secciones"><a href="#menu">Menú</a><a href="#lugar">El lugar</a><a href="#visitanos">Visítanos</a></nav>
+  <button class="cartbtn" id="openCart" type="button" aria-label="Ver mi pedido">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>
+    <span class="lbl">Mi pedido</span><span class="n" id="cartN">0</span>
+  </button>
+</div></header>
+
+<style>
+.hero{position:relative;background:var(--navy);color:#fff;overflow:hidden;padding-bottom:84px;padding-bottom:clamp(84px,10vw,140px)}
+.hero::before{content:"";position:absolute;top:0;right:0;bottom:0;left:0;opacity:.1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='48'%3E%3Cpath d='M0 12q15-10 30 0t30 0 30 0 30 0M-60 36q15-10 30 0t30 0 30 0 30 0 30 0 30 0' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E")}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);grid-template-areas:"t p" "c p";column-gap:24px;column-gap:clamp(24px,5vw,72px);row-gap:28px}
+.ht{grid-area:t;align-self:end}.hc{grid-area:c;align-self:start}.pile{grid-area:p}
+.hero h1{font-size:46px;font-size:clamp(46px,7.4vw,80px);font-weight:700}
+.hero h1 span{display:block;margin-top:10px;font:600 19px/1.2 Fredoka,sans-serif;font:600 clamp(19px,2.4vw,26px)/1.2 Fredoka,sans-serif;color:#8de3dd}
+.slogan{margin-top:18px;font-size:19px;font-size:clamp(19px,2.1vw,23px);color:#dce9f7;max-width:30ch}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.modes{display:flex;flex-wrap:wrap;gap:8px 20px;margin:24px 0 0;padding:0;list-style:none;color:#c5dbf2;font-weight:700;font-size:15px}
+.modes li{display:flex;align-items:center;gap:8px}.modes li::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--teal)}
+.pile{position:relative;height:330px;height:clamp(330px,42vw,520px)}
+.ph{position:absolute;margin:0;padding:8px 8px 36px;background:#fff;border-radius:6px;box-shadow:0 22px 44px #00000080,0 2px 0 #00000026;animation:drop .9s cubic-bezier(.2,.8,.2,1) both}
+.ph img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:3px}
+.ph figcaption{position:absolute;top:auto;right:0;bottom:9px;left:0;text-align:center;color:var(--navy);font:600 15px/1 Fredoka,sans-serif}
+.p1{width:58%;left:0;top:9%;rotate:-5deg;z-index:2}.p2{width:45%;right:1%;top:0;rotate:6deg;animation-delay:.12s}.p3{width:44%;right:7%;bottom:0;rotate:-2deg;z-index:3;animation-delay:.24s}
+.seal{position:absolute;left:36%;bottom:3%;z-index:4;width:96px;width:clamp(96px,11vw,124px);aspect-ratio:1;border-radius:50%;background:var(--coral);color:#fff;display:grid;place-content:center;text-align:center;font:600 15px/1.1 Fredoka,sans-serif;rotate:-10deg;box-shadow:0 0 0 6px var(--coral),0 12px 28px #0007;border:2px dashed #ffffffb3}
+.seal b{display:block;font-size:28px;font-size:clamp(28px,3.4vw,34px);font-weight:700}
+@keyframes drop{from{opacity:0;translate:0 48px}}
+.wave{position:absolute;left:0;bottom:-1px;width:100%;height:56px;height:clamp(56px,8vw,110px);color:var(--bg)}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr);grid-template-areas:"t" "p" "c"}.pile{height:min(94vw,440px)}.seal{left:-1%;top:-3%;bottom:auto;width:92px}}
+</style>
+<section class="hero band" id="inicio">
+  <div class="wrap">
+    <div class="ht">
+      <h1>Mariscos Torres<span>Sucursal Caudillos · Aguascalientes</span></h1>
+      <p class="slogan">El auténtico sabor del mar desde 2013.</p>
+    </div>
+    <div class="pile" role="img" aria-label="Fotos de nuestros platillos: tostiaguachile, mojarra y tacos de pescado">
+      <figure class="ph p1"><img src="img/tostiaguachile.jpg" alt="" width="350" height="350"><figcaption>Tostiaguachile</figcaption></figure>
+      <figure class="ph p2"><img src="img/mojarras.jpg" alt="" width="350" height="350"><figcaption>Mojarra</figcaption></figure>
+      <figure class="ph p3"><img src="img/tacos.jpg" alt="" width="350" height="350"><figcaption>Tacos de pescado</figcaption></figure>
+      <div class="seal"><span>Desde<b>2013</b></span></div>
+    </div>
+    <div class="hc">
+      <div class="cta">
+        <a class="btn b-white" href="#menu">Ver menú</a>
+        <button class="btn b-coral" type="button" id="orderNow">Ordenar ahora</button>
+        <a class="btn b-line" href="https://www.google.com/maps/dir/?api=1&amp;destination=Caudillos+139%2C+Jardines+de+Casa+Nueva%2C+20140+Aguascalientes%2C+Ags." target="_blank" rel="noopener">Cómo llegar</a>
+      </div>
+      <ul class="modes"><li>Comer aquí</li><li>Para recoger</li><li>A domicilio</li></ul>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1440 110" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 64c120-34 240-44 360-20s240 54 360 40 240-62 360-64 240 34 360 44v66H0z"/></svg>
+</section>
+
+<style>
+.sh{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:8px 24px;margin-bottom:22px}.sh p{max-width:46ch}
+.favs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.fc{background:var(--card);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.fc img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.fc .in{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px;flex:1}.fc h3{font-size:20px;font-weight:600}.fc p{color:var(--mut);font-size:14px}
+.fc .row{margin-top:auto;padding-top:8px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+@media(max-width:900px){.favs{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+</style>
+<section class="band" aria-labelledby="favT">
+  <div class="wrap">
+    <div class="sh"><h2 id="favT">Desde nuestra cocina</h2><p class="mut">Platillos de la casa, en fotos de nuestro restaurante.</p></div>
+    <div class="favs" id="favs"><article class="fc"><img src="img/tostiaguachile.jpg" alt="Tostadas de aguachile con aguacate, pepino y cebolla morada" width="350" height="350" loading="lazy"><div class="in"><h3>Tostiaguachile</h3><p>Tostadas con aguachile, aguacate y pepino</p><div class="row"><span class="pr">$100</span><span class="ctl" data-id="a3"></span></div></div></article><article class="fc"><img src="img/ceviche.jpg" alt="Ceviche con camarón y rebanadas de aguacate" width="350" height="350" loading="lazy"><div class="in"><h3>Plato especial</h3><p>Ceviche con camarón o pulpo</p><div class="row"><span class="pr">$150</span><span class="ctl" data-id="c3"></span></div></div></article><article class="fc"><img src="img/mojarra.jpg" alt="Mojarra frita con arroz" width="350" height="350" loading="lazy"><div class="in"><h3>Mojarra</h3><p>Precio según el tamaño de la pieza</p><div class="row"><span class="pr">$300/kg</span><span class="ctl" data-id="p3"></span></div></div></article><article class="fc"><img src="img/tacos.jpg" alt="Tacos de pescado con col morada y jitomate" width="350" height="350" loading="lazy"><div class="in"><h3>Taco de pescado</h3><div class="row"><span class="pr">$30</span><span class="ctl" data-id="ta1"></span></div></div></article></div>
+  </div>
+</section>
+
+<style>
+.promo{background:var(--teal);color:#0a2346}
+.pg{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:20px;gap:clamp(20px,4vw,56px);align-items:center}
+.pg img{display:block;width:100%;max-width:380px;height:auto;aspect-ratio:1;object-fit:cover;border:8px solid #fff;border-radius:8px;rotate:-3deg;box-shadow:0 18px 36px #0a234655;justify-self:center}
+.pg h2{color:#0a2346}.pg>div>p{margin-top:10px;font-size:18px;max-width:40ch}
+.kilo{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:10px;max-width:520px}
+.kilo li{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;background:#ffffffe6;color:#0d2242;border-radius:16px;padding:10px 12px 10px 18px}
+.kilo li>span:first-child{font-weight:800;margin-right:auto}.kilo .add{color:#c4352a}.kilo li b{font:600 22px/1 Fredoka,sans-serif}
+@media(max-width:700px){.pg{grid-template-columns:minmax(0,1fr)}.pg img{max-width:300px}}
+</style>
+<section class="band promo" aria-labelledby="kiloT">
+  <div class="wrap pg">
+    <img src="img/promo-kilo.jpg" alt="Cartel de Mariscos Torres: ceviche por kilo" width="350" height="350" loading="lazy">
+    <div>
+      <h2 id="kiloT">Ceviche por kilo</h2>
+      <p>Para la reunión, la familia o la oficina.</p>
+      <ul class="kilo">
+        <li><span>Kilo para llevar</span><b>$180</b><span class="ctl" data-id="c4"></span></li>
+        <li><span>Kilo para comer aquí</span><b>$190</b><span class="ctl" data-id="c5"></span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.mh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:12px 32px;align-items:end}.mh p{margin-top:8px}
+.search{display:flex;align-items:center;gap:10px;min-height:52px;padding:0 16px;border:2px solid var(--line);border-radius:999px;background:var(--card)}
+.search:focus-within{border-color:var(--teal)}.search svg{width:20px;height:20px;flex:none;color:var(--mut)}
+.search input{flex:1;border:0;background:transparent;font-size:16px;min-height:48px;outline:0}
+.chipsbar{position:-webkit-sticky;position:sticky;top:64px;z-index:20;background:var(--bg);margin:18px calc(-1 * max(5vw,16px)) 8px;padding:10px max(5vw,16px);border-bottom:1px solid var(--line)}
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);font-weight:800;font-size:15px;cursor:pointer;white-space:nowrap}
+.chip[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.cats{columns:2 440px;column-gap:32px;margin-top:18px}
+.cat{break-inside:avoid;margin:0 0 28px}
+.ch{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 12px;background:var(--navy);color:#fff;border-radius:999px;padding:10px 22px}
+.ch h3{font-size:25px;font-weight:700}.ch span{font-size:13px;color:#bdd4ee}
+.items{list-style:none;margin:4px 0 0;padding:0}
+.it{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 4px;border-bottom:1.5px dashed var(--line)}
+.it.hi{grid-template-columns:60px minmax(0,1fr) auto}.th{width:60px;height:60px;border-radius:12px;object-fit:cover}
+.tx b{display:block;font-size:17px;line-height:1.25}.tx span{display:block;color:var(--mut);font-size:14px;line-height:1.35;margin-top:2px}
+.rt{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.pr{font:600 19px/1 Fredoka,sans-serif;white-space:nowrap}
+.add{min-height:44px;padding:0 16px;border:2px solid var(--coral);border-radius:999px;background:transparent;color:var(--cink);font-weight:800;cursor:pointer;white-space:nowrap}
+.add:hover{background:var(--coral);color:#fff}
+.step{display:inline-flex;align-items:center;border-radius:999px;background:var(--coral);color:#fff}
+.step button{width:44px;height:44px;border:0;border-radius:999px;background:transparent;color:#fff;font-size:22px;font-weight:800;line-height:1;cursor:pointer}
+.step output{min-width:22px;text-align:center;font-weight:800}
+.na{font-size:13px;font-weight:800;color:var(--mut)}.off .pr{text-decoration:line-through;color:var(--mut)}
+.empty{padding:28px 0;font-size:18px;color:var(--mut)}
+.closed{margin-top:16px;padding:14px 18px;border-radius:14px;background:var(--card);border-left:5px solid var(--coral);font-weight:700}
+@media(max-width:700px){.mh{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="menu" aria-labelledby="menuT">
+  <div class="wrap">
+    <div class="mh">
+      <div><h2 id="menuT">Menú</h2><p class="mut">Precios en pesos. Agrega los platillos que quieras y envía tu pedido por WhatsApp.</p></div>
+      <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span class="sr">Buscar en el menú</span><input id="q" type="search" placeholder="Busca: camarón, tostada, caldo…" autocomplete="off" enterkeyhint="search"></label>
+    </div>
+    <p class="closed" id="closedNote" hidden>Por el momento no estamos tomando pedidos en línea. Llámanos al 449 624 1941.</p>
+    <div class="chipsbar"><div class="chips" id="chips" aria-label="Filtrar por categoría"></div></div>
+    <div class="cats" id="cats"><section class="cat" data-cat="ceviches" aria-labelledby="h-ceviches"><div class="ch"><h3 id="h-ceviches">Ceviches</h3></div><ul class="items"><li class="it" data-s="tostada de ceviche  ceviches"><div class="tx"><b>Tostada de ceviche</b></div><div class="rt"><span class="pr">$40</span><span class="ctl" data-id="c1"></span></div></li><li class="it" data-s="ceviche en plato  ceviches"><div class="tx"><b>Ceviche en plato</b></div><div class="rt"><span class="pr">$80</span><span class="ctl" data-id="c2"></span></div></li><li class="it hi" data-s="plato especial ceviche con camaron o pulpo ceviches"><img class="th" src="img/ceviche.jpg" alt="" width="60" height="60" loading="lazy"><div class="tx"><b>Plato especial</b><span>Ceviche con camarón o pulpo</span></div><div class="rt"><span class="pr">$150</span><span class="ctl" data-id="c3"></span></div></li><li class="it" data-s="ceviche por kilo para llevar  ceviches"><div class="tx"><b>Ceviche por kilo para llevar</b></div><div class="rt"><span class="pr">$180</span><span class="ctl" data-id="c4"></span></div></li><li class="it" data-s="ceviche por kilo para comer aqui  ceviches"><div class="tx"><b>Ceviche por kilo para comer aquí</b></div><div class="rt"><span class="pr">$190</span><span class="ctl" data-id="c5"></span></div></li><li class="it" data-s="tosticeviche  ceviches"><div class="tx"><b>Tosticeviche</b></div><div class="rt"><span class="pr">$80</span><span class="ctl" data-id="c6"></span></div></li></ul></section><section class="cat" data-cat="aguachile" aria-labelledby="h-aguachile"><div class="ch"><h3 id="h-aguachile">Aguachile verde</h3></div><ul class="items"><li class="it" data-s="aguachile verde chico  aguachile verde"><div class="tx"><b>Aguachile verde chico</b></div><div class="rt"><span class="pr">$120</span><span class="ctl" data-id="a1"></span></div></li><li class="it" data-s="aguachile verde grande  aguachile verde"><div class="tx"><b>Aguachile verde grande</b></div><div class="rt"><span class="pr">$210</span><span class="ctl" data-id="a2"></span></div></li><li class="it hi" data-s="tostiaguachile tostadas con aguachile, aguacate y pepino aguachile verde"><img class="th" src="img/tostiaguachile.jpg" alt="" width="60" height="60" loading="lazy"><div class="tx"><b>Tostiaguachile</b><span>Tostadas con aguachile, aguacate y pepino</span></div><div class="rt"><span class="pr">$100</span><span class="ctl" data-id="a3"></span></div></li></ul></section><section class="cat" data-cat="cocteles" aria-labelledby="h-cocteles"><div class="ch"><h3 id="h-cocteles">Cócteles</h3><span>Camarón, pulpo y ostión</span></div><ul class="items"><li class="it" data-s="coctel chabella  cocteles"><div class="tx"><b>Cóctel Chabella</b></div><div class="rt"><span class="pr">$160</span><span class="ctl" data-id="k1"></span></div></li><li class="it" data-s="coctel chocomilero  cocteles"><div class="tx"><b>Cóctel Chocomilero</b></div><div class="rt"><span class="pr">$115</span><span class="ctl" data-id="k2"></span></div></li></ul></section><section class="cat" data-cat="tostadas" aria-labelledby="h-tostadas"><div class="ch"><h3 id="h-tostadas">Tostadas</h3></div><ul class="items"><li class="it" data-s="tostada de camaron  tostadas"><div class="tx"><b>Tostada de camarón</b></div><div class="rt"><span class="pr">$80</span><span class="ctl" data-id="t1"></span></div></li><li class="it" data-s="tostada de pulpo  tostadas"><div class="tx"><b>Tostada de pulpo</b></div><div class="rt"><span class="pr">$80</span><span class="ctl" data-id="t2"></span></div></li><li class="it" data-s="tostada mixta camaron y pulpo tostadas"><div class="tx"><b>Tostada mixta</b><span>Camarón y pulpo</span></div><div class="rt"><span class="pr">$80</span><span class="ctl" data-id="t3"></span></div></li><li class="it" data-s="tostada especial ceviche, camaron, pulpo y ostion tostadas"><div class="tx"><b>Tostada especial</b><span>Ceviche, camarón, pulpo y ostión</span></div><div class="rt"><span class="pr">$90</span><span class="ctl" data-id="t4"></span></div></li><li class="it" data-s="tostada mix especial ceviche con camaron y pulpo tostadas"><div class="tx"><b>Tostada mix especial</b><span>Ceviche con camarón y pulpo</span></div><div class="rt"><span class="pr">$80</span><span class="ctl" data-id="t5"></span></div></li></ul></section><section class="cat" data-cat="tacos" aria-labelledby="h-tacos"><div class="ch"><h3 id="h-tacos">Tacos</h3></div><ul class="items"><li class="it hi" data-s="taco de pescado  tacos"><img class="th" src="img/tacos.jpg" alt="" width="60" height="60" loading="lazy"><div class="tx"><b>Taco de pescado</b></div><div class="rt"><span class="pr">$30</span><span class="ctl" data-id="ta1"></span></div></li><li class="it" data-s="taco de camaron  tacos"><div class="tx"><b>Taco de camarón</b></div><div class="rt"><span class="pr">$35</span><span class="ctl" data-id="ta2"></span></div></li><li class="it" data-s="taco de arrachera  tacos"><div class="tx"><b>Taco de arrachera</b></div><div class="rt"><span class="pr">$40</span><span class="ctl" data-id="ta3"></span></div></li></ul></section><section class="cat" data-cat="camarones" aria-labelledby="h-camarones"><div class="ch"><h3 id="h-camarones">Camarones</h3><span>Acompañados de arroz y ensalada</span></div><ul class="items"><li class="it" data-s="camarones al mojo de ajo  camarones"><div class="tx"><b>Camarones al mojo de ajo</b></div><div class="rt"><span class="pr">$160</span><span class="ctl" data-id="s1"></span></div></li><li class="it" data-s="camarones al ajillo  camarones"><div class="tx"><b>Camarones al ajillo</b></div><div class="rt"><span class="pr">$160</span><span class="ctl" data-id="s2"></span></div></li><li class="it" data-s="camarones empanizados  camarones"><div class="tx"><b>Camarones empanizados</b></div><div class="rt"><span class="pr">$160</span><span class="ctl" data-id="s3"></span></div></li><li class="it" data-s="camarones a la plancha  camarones"><div class="tx"><b>Camarones a la plancha</b></div><div class="rt"><span class="pr">$160</span><span class="ctl" data-id="s4"></span></div></li><li class="it" data-s="camarones a la diabla  camarones"><div class="tx"><b>Camarones a la diabla</b></div><div class="rt"><span class="pr">$160</span><span class="ctl" data-id="s5"></span></div></li><li class="it" data-s="camarones a la momia  camarones"><div class="tx"><b>Camarones a la momia</b></div><div class="rt"><span class="pr">$210</span><span class="ctl" data-id="s6"></span></div></li></ul></section><section class="cat" data-cat="filetes" aria-labelledby="h-filetes"><div class="ch"><h3 id="h-filetes">Filetes de pescado</h3><span>Acompañados de arroz y ensalada</span></div><ul class="items"><li class="it" data-s="filete al mojo de ajo  filetes de pescado"><div class="tx"><b>Filete al mojo de ajo</b></div><div class="rt"><span class="pr">$140</span><span class="ctl" data-id="f1"></span></div></li><li class="it" data-s="filete al ajillo  filetes de pescado"><div class="tx"><b>Filete al ajillo</b></div><div class="rt"><span class="pr">$140</span><span class="ctl" data-id="f2"></span></div></li><li class="it" data-s="filete empanizado  filetes de pescado"><div class="tx"><b>Filete empanizado</b></div><div class="rt"><span class="pr">$140</span><span class="ctl" data-id="f3"></span></div></li><li class="it" data-s="filete a la plancha  filetes de pescado"><div class="tx"><b>Filete a la plancha</b></div><div class="rt"><span class="pr">$140</span><span class="ctl" data-id="f4"></span></div></li><li class="it" data-s="filete a la diabla  filetes de pescado"><div class="tx"><b>Filete a la diabla</b></div><div class="rt"><span class="pr">$140</span><span class="ctl" data-id="f5"></span></div></li></ul></section><section class="cat" data-cat="pescados" aria-labelledby="h-pescados"><div class="ch"><h3 id="h-pescados">Mojarra y empapelados</h3></div><ul class="items"><li class="it" data-s="empapelado de pescado  mojarra y empapelados"><div class="tx"><b>Empapelado de pescado</b></div><div class="rt"><span class="pr">$160</span><span class="ctl" data-id="p1"></span></div></li><li class="it" data-s="empapelado de pescado y camaron  mojarra y empapelados"><div class="tx"><b>Empapelado de pescado y camarón</b></div><div class="rt"><span class="pr">$180</span><span class="ctl" data-id="p2"></span></div></li><li class="it hi" data-s="mojarra precio segun el tamano de la pieza mojarra y empapelados"><img class="th" src="img/mojarra.jpg" alt="" width="60" height="60" loading="lazy"><div class="tx"><b>Mojarra</b><span>Precio según el tamaño de la pieza</span></div><div class="rt"><span class="pr">$300/kg</span><span class="ctl" data-id="p3"></span></div></li></ul></section><section class="cat" data-cat="caldos" aria-labelledby="h-caldos"><div class="ch"><h3 id="h-caldos">Caldos</h3></div><ul class="items"><li class="it" data-s="caldo de camaron  caldos"><div class="tx"><b>Caldo de camarón</b></div><div class="rt"><span class="pr">$140</span><span class="ctl" data-id="d1"></span></div></li><li class="it" data-s="caldo de pescado  caldos"><div class="tx"><b>Caldo de pescado</b></div><div class="rt"><span class="pr">$130</span><span class="ctl" data-id="d2"></span></div></li><li class="it" data-s="sopa de mariscos  caldos"><div class="tx"><b>Sopa de mariscos</b></div><div class="rt"><span class="pr">$160</span><span class="ctl" data-id="d3"></span></div></li></ul></section><section class="cat" data-cat="carnes" aria-labelledby="h-carnes"><div class="ch"><h3 id="h-carnes">Carnes, pollo y más</h3></div><ul class="items"><li class="it hi" data-s="enchiladas verdes de pollo 4 piezas carnes, pollo y mas"><img class="th" src="img/enchiladas.jpg" alt="" width="60" height="60" loading="lazy"><div class="tx"><b>Enchiladas verdes de pollo</b><span>4 piezas</span></div><div class="rt"><span class="pr">$80</span><span class="ctl" data-id="m1"></span></div></li><li class="it" data-s="arrachera con frijoles, guacamole, cebolla y chiles toreados carnes, pollo y mas"><div class="tx"><b>Arrachera</b><span>Con frijoles, guacamole, cebolla y chiles toreados</span></div><div class="rt"><span class="pr">$190</span><span class="ctl" data-id="m2"></span></div></li><li class="it" data-s="pechuga de pollo con arroz con ensalada carnes, pollo y mas"><div class="tx"><b>Pechuga de pollo con arroz</b><span>Con ensalada</span></div><div class="rt"><span class="pr">$140</span><span class="ctl" data-id="m3"></span></div></li><li class="it" data-s="pechuga de pollo con frijoles con ensalada carnes, pollo y mas"><div class="tx"><b>Pechuga de pollo con frijoles</b><span>Con ensalada</span></div><div class="rt"><span class="pr">$140</span><span class="ctl" data-id="m4"></span></div></li><li class="it" data-s="hamburguesa regular con papas fritas carnes, pollo y mas"><div class="tx"><b>Hamburguesa regular</b><span>Con papas fritas</span></div><div class="rt"><span class="pr">$80</span><span class="ctl" data-id="m5"></span></div></li><li class="it" data-s="alitas bbq  carnes, pollo y mas"><div class="tx"><b>Alitas BBQ</b></div><div class="rt"><span class="pr">$100</span><span class="ctl" data-id="m6"></span></div></li><li class="it" data-s="alitas bufalo  carnes, pollo y mas"><div class="tx"><b>Alitas búfalo</b></div><div class="rt"><span class="pr">$100</span><span class="ctl" data-id="m7"></span></div></li><li class="it" data-s="alitas parmesano  carnes, pollo y mas"><div class="tx"><b>Alitas parmesano</b></div><div class="rt"><span class="pr">$100</span><span class="ctl" data-id="m8"></span></div></li><li class="it" data-s="nuggets con papas carnes, pollo y mas"><div class="tx"><b>Nuggets</b><span>Con papas</span></div><div class="rt"><span class="pr">$90</span><span class="ctl" data-id="m9"></span></div></li></ul></section><section class="cat" data-cat="bebidas" aria-labelledby="h-bebidas"><div class="ch"><h3 id="h-bebidas">Bebidas</h3></div><ul class="items"><li class="it" data-s="refresco de vidrio 355 ml productos coca-cola bebidas"><div class="tx"><b>Refresco de vidrio 355 ml</b><span>Productos Coca-Cola</span></div><div class="rt"><span class="pr">$25</span><span class="ctl" data-id="b1"></span></div></li><li class="it" data-s="refresco desechable 600 ml productos coca-cola bebidas"><div class="tx"><b>Refresco desechable 600 ml</b><span>Productos Coca-Cola</span></div><div class="rt"><span class="pr">$30</span><span class="ctl" data-id="b2"></span></div></li><li class="it" data-s="jugo boing de lata 355 ml  bebidas"><div class="tx"><b>Jugo Boing de lata 355 ml</b></div><div class="rt"><span class="pr">$25</span><span class="ctl" data-id="b3"></span></div></li><li class="it" data-s="agua de sabor del dia ½ litro  bebidas"><div class="tx"><b>Agua de sabor del día ½ litro</b></div><div class="rt"><span class="pr">$20</span><span class="ctl" data-id="b4"></span></div></li><li class="it" data-s="agua de sabor del dia 1 litro  bebidas"><div class="tx"><b>Agua de sabor del día 1 litro</b></div><div class="rt"><span class="pr">$35</span><span class="ctl" data-id="b5"></span></div></li><li class="it" data-s="agua natural 1 litro  bebidas"><div class="tx"><b>Agua natural 1 litro</b></div><div class="rt"><span class="pr">$25</span><span class="ctl" data-id="b6"></span></div></li><li class="it" data-s="vaso chelado limon y sal bebidas"><div class="tx"><b>Vaso chelado</b><span>Limón y sal</span></div><div class="rt"><span class="pr">$15</span><span class="ctl" data-id="b7"></span></div></li><li class="it" data-s="clamato preparado salsas negras, limon y sal bebidas"><div class="tx"><b>Clamato preparado</b><span>Salsas negras, limón y sal</span></div><div class="rt"><span class="pr">$40</span><span class="ctl" data-id="b8"></span></div></li></ul></section></div>
+    <p class="empty" id="empty" hidden>No encontramos platillos con “<span id="emq"></span>”. Prueba con otra palabra.</p>
+  </div>
+</section>
+
+<style>
+.lugar{background:var(--card)}
+.lg{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:24px;gap:clamp(24px,4vw,56px);align-items:center}
+.lg p{margin-top:14px;font-size:18px;max-width:42ch}
+.facts{list-style:none;margin:22px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.facts li{background:var(--bg);border:1.5px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:800;font-size:15px}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.gal img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:14px}.gal img:first-child{grid-column:span 2;grid-row:span 2}
+@media(max-width:760px){.lg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band lugar" id="lugar" aria-labelledby="lugarT">
+  <div class="wrap lg">
+    <div>
+      <h2 id="lugarT">Un rincón del mar en Jardines de Casa Nueva</h2>
+      <p>Restaurante de mariscos con sabor, servicio y calidad desde 2013. Ven a comer con nosotros, pasa por tu pedido o recíbelo en casa.</p>
+      <ul class="facts"><li>Desde 2013</li><li>Pescados y mariscos</li><li>Caudillos 139</li></ul>
+    </div>
+    <div class="gal">
+      <img src="img/interior.jpg" alt="Comedor de Mariscos Torres con su mural de ancla, pulpos y langostas" width="350" height="350" loading="lazy">
+      <img src="img/copa.jpg" alt="Copa de mariscos en una mesa del restaurante" width="350" height="350" loading="lazy">
+      <img src="img/coctel.jpg" alt="Cóctel de mariscos frente al mural" width="350" height="350" loading="lazy">
+      <img src="img/aguachile.jpg" alt="Camarones con aguacate, pepino y cebolla" width="293" height="293" loading="lazy">
+      <img src="img/mesa.jpg" alt="Mojarra con arroz en una mesa del restaurante" width="350" height="350" loading="lazy">
+      <img src="img/local.jpg" alt="Frente del restaurante con su letrero de platillos" width="350" height="350" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<style>
+.visit{background:var(--deep);color:#fff}.visit a:not(.btn){color:#8de3dd}
+.vg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px;gap:clamp(24px,4vw,56px);align-items:center}
+.info{margin:20px 0 24px;display:grid;gap:14px}.info div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;padding-bottom:14px;border-bottom:1px solid #ffffff22}
+.info dt{color:#a9c3e2;font-weight:700}.info dd{margin:0;font-weight:700;font-size:17px}
+.vfig{margin:0}.vfig img{display:block;width:100%;max-width:440px;height:auto;aspect-ratio:1;object-fit:cover;border-radius:20px;margin-left:auto;margin-right:auto}
+.vfig figcaption{text-align:center;color:#c3d6ec;margin-top:10px;font-size:15px}
+@media(max-width:760px){.vg{grid-template-columns:minmax(0,1fr)}.info div{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section class="band visit" id="visitanos" aria-labelledby="visT">
+  <div class="wrap vg">
+    <div>
+      <h2 id="visT">Visítanos</h2>
+      <dl class="info">
+        <div><dt>Dirección</dt><dd>Caudillos 139, Jardines de Casa Nueva, 20140 Aguascalientes, Ags.</dd></div>
+        <div><dt>Teléfono</dt><dd><a href="tel:+524496241941">449 624 1941</a></dd></div>
+        <div><dt>WhatsApp</dt><dd><a href="https://wa.me/5214492232765?text=Hola%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener">449 223 2765</a></dd></div>
+        <div><dt>Horario</dt><dd id="hor">Pregúntanos por WhatsApp o llámanos al 449 624 1941.</dd></div>
+        <div><dt>Facebook</dt><dd><a href="https://www.facebook.com/search/top?q=Mariscos%20Torres%20Suc.%20Caudillos" target="_blank" rel="noopener">Mariscos Torres Suc. Caudillos</a></dd></div>
+      </dl>
+      <div class="cta">
+        <a class="btn b-coral" href="https://www.google.com/maps/dir/?api=1&amp;destination=Caudillos+139%2C+Jardines+de+Casa+Nueva%2C+20140+Aguascalientes%2C+Ags." target="_blank" rel="noopener">Cómo llegar</a>
+        <a class="btn b-wa" href="https://wa.me/5214492232765?text=Hola%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+        <a class="btn b-line" href="https://www.google.com/maps/search/?api=1&amp;query=Caudillos+139%2C+Jardines+de+Casa+Nueva%2C+20140+Aguascalientes" target="_blank" rel="noopener">Ver en Google Maps</a>
+      </div>
+    </div>
+    <figure class="vfig"><img src="img/fachada.jpg" alt="Fachada de Mariscos Torres con su letrero" width="350" height="350" loading="lazy"><figcaption>Busca nuestro letrero en la calle Caudillos.</figcaption></figure>
+  </div>
+</section>
+
+<style>
+.og{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:20px;gap:clamp(20px,4vw,56px);align-items:start}.og>div p{margin-top:12px;font-size:18px;max-width:38ch}
+.opf{display:grid;gap:14px;background:var(--card);padding:16px;padding:clamp(16px,3vw,28px);border-radius:20px}
+.stars{border:0;padding:0;margin:0}.stars legend{font-weight:800;margin-bottom:6px}
+.st{width:48px;height:48px;border:0;background:transparent;font-size:34px;line-height:1;color:var(--line);cursor:pointer;padding:0}.st[aria-pressed=true]{color:#f2a900}
+.fld{display:grid;gap:6px;margin:0 0 14px}.fld>span{font-weight:800;font-size:15px}.fld i{font-style:normal;font-weight:600;color:var(--mut)}.fld small{color:var(--mut);font-size:13px}
+.fld input,.fld textarea{width:100%;min-height:48px;padding:10px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--bg);font-size:16px}
+.fld textarea{resize:vertical;min-height:96px}.fld input:focus,.fld textarea:focus{border-color:var(--teal);outline:0}
+.fld.bad input,.fld.bad textarea{border-color:var(--cink)}.msg,.err{color:var(--cink);font-size:14px;font-weight:800}
+.opf .fld{margin:0}
+@media(max-width:760px){.og{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="opinion" aria-labelledby="opT">
+  <div class="wrap og">
+    <div><h2 id="opT">¿Qué tal te fue?</h2><p class="mut">Cuéntanos tu experiencia. Tu mensaje llega directo al WhatsApp del restaurante y nos ayuda a mejorar.</p></div>
+    <form class="opf" id="opForm">
+      <fieldset class="stars"><legend>Tu calificación <span class="mut">(opcional)</span></legend><div id="stars"></div></fieldset>
+      <label class="fld"><span>Tu nombre <i>(opcional)</i></span><input id="opName" maxlength="60" autocomplete="given-name"></label>
+      <label class="fld"><span>Tu comentario</span><textarea id="opText" maxlength="600" rows="4"></textarea></label>
+      <p class="err" id="opErr" hidden>Escribe tu comentario antes de enviarlo.</p>
+      <a class="btn b-wa" id="opSend" href="https://wa.me/5214492232765" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+    </form>
+  </div>
+</section>
+
+<style>
+.foot{background:var(--navy);color:#cfe0f3;padding:28px max(5vw,16px) 32px;font-size:15px}.foot .wrap{display:grid;gap:6px}.foot b{color:#fff;font:400 30px/1 Allura,cursive}
+.bar span,.bar b{white-space:nowrap}.bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:25;max-width:620px;margin:0 auto;min-height:58px;padding:0 20px;border:0;border-radius:18px;background:var(--coral);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:800;font-size:16px;box-shadow:0 12px 30px #0006;cursor:pointer}
+body.has-bar{padding-bottom:84px}
+@media(min-width:761px){.bar{display:none}body.has-bar{padding-bottom:0}}
+.toast{position:fixed;left:50%;bottom:86px;z-index:60;translate:-50% 16px;opacity:0;max-width:calc(100% - 32px);padding:12px 18px;border-radius:12px;background:var(--deep);color:#fff;font-weight:700;box-shadow:0 8px 24px #0005;pointer-events:none;transition:opacity .25s,translate .25s}
+.toast.on{opacity:1;translate:-50% 0}.toast.up{bottom:auto;top:78px}
+</style>
+<footer class="foot"><div class="wrap">
+  <b>Mariscos Torres</b>
+  <span>Suc. Caudillos · Caudillos 139, Jardines de Casa Nueva, Aguascalientes · Tel. 449 624 1941 · WhatsApp 449 223 2765</span>
+  <span>Precios sujetos a cambio sin previo aviso.</span>
+</div></footer>
+<button class="bar" id="bar" type="button" hidden><span>Ver pedido (<span id="barN">0</span>)</span><b id="barT">$0</b></button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<style>
+.scrim{position:fixed;top:0;right:0;bottom:0;left:0;z-index:40;background:#020a18a6}
+@supports not (aspect-ratio:1){.seal{width:96px!important;height:96px}}
+.jsfail{display:none}.nojs-mode .jsfail{display:block;background:#ff5d4f;color:#fff;padding:14px max(5vw,16px);font-weight:800;text-align:center;font-size:17px}.nojs-mode .jsfail a{color:#fff}
+.nojs-mode .chipsbar,.nojs-mode .cartbtn,.nojs-mode #orderNow,.nojs-mode .search,.nojs-mode .ctl,.nojs-mode #bar,.nojs-mode #drawer,.nojs-mode #scrim,.nojs-mode #dlBar,.nojs-mode #opForm .stars,.nojs-mode #opForm .fld{display:none!important}
+.drawer{position:fixed;top:0;right:0;bottom:0;z-index:50;width:min(100%,460px);background:var(--bg);display:flex;flex-direction:column;box-shadow:-20px 0 50px #0006;animation:slide .28s ease-out}
+@keyframes slide{from{translate:60px 0;opacity:0}}
+.dh{display:flex;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line)}.dh h2{font-size:24px;margin-right:auto}
+.ib{width:44px;height:44px;flex:none;border:0;border-radius:50%;background:var(--card);display:grid;place-items:center;cursor:pointer}.ib svg{width:20px;height:20px}
+.db{flex:1;overflow-y:auto;padding:14px 16px 24px;overscroll-behavior:contain}
+.df{border-top:1px solid var(--line);padding:10px 16px 14px;display:grid;gap:8px;box-shadow:0 -10px 24px #00000014}
+.tot{display:grid;gap:4px}.tot div{display:flex;justify-content:space-between;gap:12px}.tot .grand{font:600 21px/1.3 Fredoka,sans-serif}.tnote{font-size:13px;color:var(--mut)}
+.lines{list-style:none;margin:0;padding:0}.lines .line:last-child{border-bottom:0}
+.line{display:grid;grid-template-columns:56px minmax(0,1fr) auto;grid-template-areas:"i n t" "i s r" "o o o";gap:8px 12px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.li{grid-area:i;align-self:start;width:56px;height:56px;border-radius:12px;object-fit:cover}.ph0{display:grid;place-items:center;background:var(--card);color:var(--tink)}.ph0 svg{width:28px;height:28px}
+.ln{grid-area:n}.ln b{display:block;line-height:1.25}.ln span{color:var(--mut);font-size:14px}
+.lt{grid-area:t;font:600 17px/1 Fredoka,sans-serif;white-space:nowrap;justify-self:end}
+.line .step{grid-area:s;justify-self:start}.step.sm button{width:40px;height:40px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:8px}.fb{display:grid;gap:8px;padding:12px;border-radius:12px;background:var(--card);border-left:4px solid var(--wa);font-size:15px}.row2 .btn{padding:0 10px}
+.rm{grid-area:r;justify-self:end;min-height:44px;border:0;background:transparent;color:var(--cink);font-weight:800;cursor:pointer}
+.note{grid-area:o;width:100%;min-height:44px;padding:8px 12px;border:1.5px dashed var(--line);border-radius:10px;background:var(--bg);font-size:16px}
+.emptyc{text-align:center;padding:40px 8px;display:grid;gap:10px;justify-items:center}.emptyc .big{font:600 22px/1.2 Fredoka,sans-serif}
+/* datos del pedido */
+.dat{margin-top:18px;padding-top:2px;border-top:1px solid var(--line)}
+.dt{font:600 19px/1.2 Fredoka,sans-serif;margin:16px 0 10px}.dt i{font:600 14px/1 Nunito,sans-serif;font-style:normal;color:var(--mut)}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0 0 14px}.opts.o3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.opt{position:relative;display:block;cursor:pointer}
+.opt input{position:absolute;top:0;right:0;bottom:0;left:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.opt span{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;height:100%;min-height:52px;padding:8px 6px;border:2px solid var(--line);border-radius:14px;background:var(--card);font-weight:800;font-size:15px;line-height:1.15;text-align:center}
+.o3 .opt span{min-height:70px;font-size:14px}.opt svg{width:24px;height:24px;flex:none;color:var(--tink)}
+.opt input:checked+span{border-color:var(--teal);background:var(--sel);box-shadow:inset 0 0 0 1px var(--teal)}
+.opt input:focus-visible+span{outline:3px solid var(--teal);outline-offset:2px}
+.opts.bad .opt span{border-color:var(--cink)}
+.fld+.err,.opts+.err{margin:-6px 0 14px}
+#cInd{min-height:72px}
+.hint{display:grid;gap:10px;justify-items:start;margin:0 0 14px;padding:12px 14px;border-radius:12px;background:var(--card);border-left:4px solid var(--coral);font-size:14px}.hint .btn{min-height:44px;font-size:15px;padding:0 16px}
+.sub>.tnote{margin:0 0 14px}
+.loc{display:grid;gap:4px;justify-items:start;margin:0 0 12px}.loc .btn{min-height:44px;padding:0 16px;font-size:15px}.loc .opc{font-style:normal;font-weight:600;color:var(--mut)}
+.lnk{min-height:40px;padding:0;border:0;background:none;color:var(--cink);font-weight:800;text-decoration:underline;cursor:pointer}
+.more{display:grid;gap:8px;margin-top:4px;padding-top:16px;border-top:1px solid var(--line)}
+.manual{display:grid;gap:6px}.manual .tnote{margin:0}
+#msgText{width:100%;min-height:150px;padding:10px 14px;border:1.5px solid var(--teal);border-radius:12px;background:var(--bg);color:var(--ink);font:inherit;font-size:15px;resize:vertical}
+.btn.warn{background:var(--coral);border-color:var(--coral);color:#fff}
+</style>
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dTitle" hidden>
+  <header class="dh">
+    <h2 id="dTitle" tabindex="-1">Tu pedido</h2>
+    <button class="ib" id="dClose" type="button" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </header>
+  <div class="db" id="dBody">
+    <ul class="lines" id="lines"></ul>
+    <div class="emptyc" id="emptyCart">
+      <p class="big">Tu pedido está vacío</p>
+      <p class="mut">Agrega platillos desde el menú.</p>
+      <button class="btn b-coral" type="button" data-go-menu>Ver menú</button>
+    </div>
+    <div id="orderBox" hidden>
+      <form class="dat" id="datForm" novalidate>
+        <h3 class="dt" id="modoT">¿Cómo quieres tu pedido?</h3>
+        <div class="opts o3" id="modos" role="radiogroup" aria-labelledby="modoT"></div>
+        <p class="err" id="eModo" hidden>Elige cómo quieres tu pedido.</p>
+        <div class="hint" id="aquiHint" hidden><p id="aquiTxt"></p><button class="btn b-ghost" type="button" id="swapKilo">Cambiar al de llevar</button></div>
+        <label class="fld"><span>Tu nombre</span><input id="cNombre" autocomplete="name" maxlength="60"></label>
+        <p class="err" id="eNombre" hidden>Escribe tu nombre.</p>
+        <div class="sub" id="boxDom" hidden>
+          <label class="fld"><span>Calle y número</span><input id="cCalle" autocomplete="address-line1" maxlength="120"></label>
+          <p class="err" id="eCalle" hidden>Escribe tu calle y número.</p>
+          <label class="fld"><span>Colonia</span><input id="cColonia" autocomplete="address-line2" maxlength="80"></label>
+          <p class="err" id="eColonia" hidden>Escribe tu colonia.</p>
+          <label class="fld"><span>Referencias <i>(opcional)</i></span><input id="cRef" maxlength="140" placeholder="Ej. portón negro, frente a la tienda"></label>
+          <div class="loc">
+            <button class="btn b-ghost" type="button" id="locBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span id="locLbl">Compartir mi ubicación</span> <i class="opc">(opcional)</i></button>
+            <p class="tnote" id="locMsg" role="status"></p>
+            <button class="lnk" type="button" id="locDel" hidden>Quitar ubicación</button>
+          </div>
+          <p class="tnote">El costo de envío depende de tu colonia y te lo confirmamos por WhatsApp.</p>
+        </div>
+        <div class="sub" id="boxRec" hidden>
+          <p class="tnote">Recoges en Caudillos 139, Jardines de Casa Nueva.</p>
+          <label class="fld"><span>¿A qué hora pasas? <i>(opcional)</i></span><input id="cHora" type="time"></label>
+        </div>
+        <div class="sub" id="boxAqui" hidden>
+          <label class="fld"><span>¿Para cuántas personas? <i>(opcional)</i></span><input id="cPers" type="number" min="1" max="50" inputmode="numeric"></label>
+        </div>
+        <h3 class="dt" id="pagoT">¿Cómo vas a pagar? <i>(opcional)</i></h3>
+        <div class="opts" id="pagos" role="radiogroup" aria-labelledby="pagoT"></div>
+        <p class="tnote" id="trfNote" hidden>Te mandamos los datos para la transferencia por WhatsApp.</p>
+        <label class="fld" id="boxCambio" hidden><span>¿Con cuánto pagas? <i>(opcional, para llevarte cambio)</i></span><input id="cCambio" inputmode="numeric" maxlength="6" placeholder="Ej. 500"></label>
+        <label class="fld"><span>Indicaciones <i>(opcional)</i></span><textarea id="cInd" maxlength="300" rows="2" placeholder="Ej. sin cubiertos, tocar el timbre…"></textarea></label>
+      </form>
+      <div class="more">
+        <button class="btn b-ghost wide" id="copy" type="button">Copiar pedido</button>
+        <p class="tnote">Si WhatsApp no se abre, toca “Copiar pedido” y pégalo en un chat con el <span class="waNum">449 223 2765</span>.</p>
+        <div class="manual" id="manual" hidden><p class="tnote"><b>No se pudo copiar solo.</b> Mantén presionado el texto, elige “Seleccionar todo” y luego “Copiar”.</p><textarea id="msgText" readonly rows="8" aria-label="Texto de tu pedido"></textarea></div>
+        <div class="row2"><button class="btn b-ghost" id="dMore" type="button">Seguir comprando</button><button class="btn b-ghost" id="clear" type="button">Vaciar</button></div>
+      </div>
+    </div>
+  </div>
+  <footer class="df" id="sendBox" hidden>
+    <div class="tot">
+      <div class="grand"><span>Total</span><b id="grand">$0</b></div>
+      <p class="tnote" id="kgNote" hidden>La mojarra se cobra según el peso de la pieza ($300 por kilo).</p>
+      <p class="tnote" id="envNote" hidden>Más el envío, que te confirmamos por WhatsApp.</p>
+    </div>
+    <a class="btn b-wa wide" id="send" href="https://wa.me/5214492232765" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.5a8.5 8.5 0 0 1-12.7 7.4L3.5 20l1.2-4.1a8.5 8.5 0 1 1 15.8-4.4z"/></svg>Enviar pedido por WhatsApp</a>
+    <div class="fb" id="fallback" hidden>
+      <p><b>¿No se abrió WhatsApp?</b> Copia tu pedido y pégalo en un chat con el <span class="waNum">449 223 2765</span>.</p>
+      <button class="btn b-ghost wide" id="fbCopy" type="button">Copiar pedido</button>
+    </div>
+  </footer>
+</aside>
+
+<script>
+{
+/* ===== CONFIGURACIÓN: aquí se cambian los datos del restaurante ===== */
+const CONFIG={
+  wa:'5214492232765',              // WhatsApp que recibe los pedidos: 52 + 1 + los 10 dígitos
+  horario:'',                      // Ej. 'Lunes a domingo, 10:00 a 18:00'. Vacío: dice "Pregúntanos por WhatsApp…"
+  pedidos:true,                    // false: se apagan los pedidos en línea y solo se ve el menú
+  pagos:['Efectivo','Transferencia'] // formas de pago que se ofrecen al cliente
+};
+const CATS=[['ceviches','Ceviches',''],['aguachile','Aguachile verde',''],['cocteles','Cócteles','Camarón, pulpo y ostión'],['tostadas','Tostadas',''],['tacos','Tacos',''],['camarones','Camarones','Acompañados de arroz y ensalada'],['filetes','Filetes de pescado','Acompañados de arroz y ensalada'],['pescados','Mojarra y empapelados',''],['caldos','Caldos',''],['carnes','Carnes, pollo y más',''],['bebidas','Bebidas','']];
+const RAW=[
+['c1','ceviches','Tostada de ceviche','',40],['c2','ceviches','Ceviche en plato','',80],['c3','ceviches','Plato especial','Ceviche con camarón o pulpo',150,'ceviche'],['c4','ceviches','Ceviche por kilo para llevar','',180],['c5','ceviches','Ceviche por kilo para comer aquí','',190],['c6','ceviches','Tosticeviche','',80],
+['a1','aguachile','Aguachile verde chico','',120],['a2','aguachile','Aguachile verde grande','',210],['a3','aguachile','Tostiaguachile','Tostadas con aguachile, aguacate y pepino',100,'tostiaguachile'],
+['k1','cocteles','Cóctel Chabella','',160],['k2','cocteles','Cóctel Chocomilero','',115],
+['t1','tostadas','Tostada de camarón','',80],['t2','tostadas','Tostada de pulpo','',80],['t3','tostadas','Tostada mixta','Camarón y pulpo',80],['t4','tostadas','Tostada especial','Ceviche, camarón, pulpo y ostión',90],['t5','tostadas','Tostada mix especial','Ceviche con camarón y pulpo',80],
+['ta1','tacos','Taco de pescado','',30,'tacos'],['ta2','tacos','Taco de camarón','',35],['ta3','tacos','Taco de arrachera','',40],
+['s1','camarones','Camarones al mojo de ajo','',160],['s2','camarones','Camarones al ajillo','',160],['s3','camarones','Camarones empanizados','',160],['s4','camarones','Camarones a la plancha','',160],['s5','camarones','Camarones a la diabla','',160],['s6','camarones','Camarones a la momia','',210],
+['f1','filetes','Filete al mojo de ajo','',140],['f2','filetes','Filete al ajillo','',140],['f3','filetes','Filete empanizado','',140],['f4','filetes','Filete a la plancha','',140],['f5','filetes','Filete a la diabla','',140],
+['p1','pescados','Empapelado de pescado','',160],['p2','pescados','Empapelado de pescado y camarón','',180],['p3','pescados','Mojarra','Precio según el tamaño de la pieza',300,'mojarra','kg'],
+['d1','caldos','Caldo de camarón','',140],['d2','caldos','Caldo de pescado','',130],['d3','caldos','Sopa de mariscos','',160],
+['m1','carnes','Enchiladas verdes de pollo','4 piezas',80,'enchiladas'],['m2','carnes','Arrachera','Con frijoles, guacamole, cebolla y chiles toreados',190],['m3','carnes','Pechuga de pollo con arroz','Con ensalada',140],['m4','carnes','Pechuga de pollo con frijoles','Con ensalada',140],['m5','carnes','Hamburguesa regular','Con papas fritas',80],['m6','carnes','Alitas BBQ','',100],['m7','carnes','Alitas búfalo','',100],['m8','carnes','Alitas parmesano','',100],['m9','carnes','Nuggets','Con papas',90],
+['b1','bebidas','Refresco de vidrio 355 ml','Productos Coca-Cola',25],['b2','bebidas','Refresco desechable 600 ml','Productos Coca-Cola',30],['b3','bebidas','Jugo Boing de lata 355 ml','',25],['b4','bebidas','Agua de sabor del día ½ litro','',20],['b5','bebidas','Agua de sabor del día 1 litro','',35],['b6','bebidas','Agua natural 1 litro','',25],['b7','bebidas','Vaso chelado','Limón y sal',15],['b8','bebidas','Clamato preparado','Salsas negras, limón y sal',40]
+];
+const OFF=[]; // ids de platillos agotados
+const FAV=['a3','c3','p3','ta1'];
+const ALT={tostiaguachile:'Tostadas de aguachile con aguacate, pepino y cebolla morada',ceviche:'Ceviche con camarón y rebanadas de aguacate',mojarra:'Mojarra frita con arroz',tacos:'Tacos de pescado con col morada y jitomate'};
+const ANCHOR='<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="8.5" r="4"/><path d="M24 12.5V42M16 19.5h16M7 27c1.5 9.5 8.5 15 17 15s15.5-5.5 17-15"/></svg>';
+const ITEMS={};
+RAW.forEach(([id,cat,n,d,p,img,u])=>{ITEMS[id]={id,cat,n,d,p,img,kg:u==='kg',off:OFF.includes(id)}});
+const $=s=>document.querySelector(s);
+const money=n=>'$'+n.toLocaleString('es-MX');
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const waLink=t=>'https://wa.me/'+CONFIG.wa+(t?'?text='+encodeURIComponent(t):'');
+const priceTxt=it=>it.kg?money(it.p)+'/kg':money(it.p);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const imgSrc=n=>(window.MT_IMG&&window.MT_IMG[n])||'img/'+n+'.jpg';
+if(window.MT_IMG)document.querySelectorAll('img[data-mt]').forEach(i=>{if(window.MT_IMG[i.dataset.mt])i.src=window.MT_IMG[i.dataset.mt]});
+const mkStore=w=>({get(k,f){try{const v=window[w].getItem(k);return v?JSON.parse(v):f}catch(e){return f}},set(k,v){try{window[w].setItem(k,JSON.stringify(v))}catch(e){}}});
+const store=mkStore('localStorage'),sess=mkStore('sessionStorage');
+
+function cleanCart(c){
+  if(!c||typeof c!=='object'||Array.isArray(c))return {};
+  for(const id of Object.keys(c)){const l=c[id];if(!ITEMS[id]||ITEMS[id].off||!l||!(l.q>0)){delete c[id];continue}l.q=Math.min(99,Math.floor(l.q));l.note=typeof l.note==='string'?l.note.slice(0,120):''}
+  return c;
+}
+let cart=CONFIG.pedidos?cleanCart(store.get('mt-cart-v1',{})):{};
+const saveCart=()=>store.set('mt-cart-v1',cart);
+
+function ctlHTML(id){
+  const it=ITEMS[id];
+  if(it.off)return '<span class="na">Agotado hoy</span>';
+  if(!CONFIG.pedidos)return '';
+  const q=cart[id]?cart[id].q:0;
+  if(!q)return `<button type="button" class="add" data-add="${id}" aria-label="Agregar ${it.n}">Agregar</button>`;
+  return `<span class="step" role="group" aria-label="Cantidad de ${it.n}"><button type="button" data-dec="${id}" aria-label="Quitar uno">−</button><output>${q}</output><button type="button" data-inc="${id}" aria-label="Agregar uno más">+</button></span>`;
+}
+function updCtl(id){
+  document.querySelectorAll(`.ctl[data-id="${id}"]`).forEach(el=>{
+    const q=cart[id]?cart[id].q:0,out=el.querySelector('output');
+    if(q&&out){out.textContent=q;return}
+    const had=el.contains(document.activeElement);
+    el.innerHTML=ctlHTML(id);
+    if(had){const f=el.querySelector('[data-inc]')||el.querySelector('[data-add]');if(f)f.focus()}
+  });
+}
+
+/* favoritos y menú */
+$('#favs').innerHTML=FAV.map(id=>{const it=ITEMS[id];return `<article class="fc"><img src="${imgSrc(it.img)}" alt="${ALT[it.img]||''}" width="350" height="350" loading="lazy"><div class="in"><h3>${it.n}</h3>${it.d?`<p>${it.d}</p>`:''}<div class="row"><span class="pr">${priceTxt(it)}</span><span class="ctl" data-id="${id}"></span></div></div></article>`}).join('');
+const catName=c=>(CATS.find(x=>x[0]===c)||[])[1]||'';
+const itemHTML=it=>`<li class="it${it.img?' hi':''}${it.off?' off':''}" data-s="${norm(it.n+' '+it.d+' '+catName(it.cat))}">${it.img?`<img class="th" src="${imgSrc(it.img)}" alt="" width="60" height="60" loading="lazy">`:''}<div class="tx"><b>${it.n}</b>${it.d?`<span>${it.d}</span>`:''}</div><div class="rt"><span class="pr">${priceTxt(it)}</span><span class="ctl" data-id="${it.id}"></span></div></li>`;
+const catsEl=$('#cats');
+catsEl.innerHTML=CATS.map(([cid,cn,note])=>`<section class="cat" data-cat="${cid}" aria-labelledby="h-${cid}"><div class="ch"><h3 id="h-${cid}">${cn}</h3>${note?`<span>${note}</span>`:''}</div><ul class="items">${RAW.filter(r=>r[1]===cid).map(r=>itemHTML(ITEMS[r[0]])).join('')}</ul></section>`).join('');
+document.querySelectorAll('.ctl').forEach(el=>{el.innerHTML=ctlHTML(el.dataset.id)});
+
+const chipsEl=$('#chips'),qEl=$('#q');let active='all';
+chipsEl.innerHTML=[['all','Todo'],...CATS.map(c=>[c[0],c[1]])].map(([id,n])=>`<button type="button" class="chip" data-chip="${id}" aria-pressed="${id==='all'}">${n}</button>`).join('');
+function setChip(id){active=id;chipsEl.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.chip===id)))}
+function applyFilter(){
+  const q=norm(qEl.value.trim());let any=false;
+  catsEl.querySelectorAll('.cat').forEach(sec=>{
+    const inCat=active==='all'||sec.dataset.cat===active;let vis=0;
+    sec.querySelectorAll('.it').forEach(li=>{const ok=inCat&&(!q||li.dataset.s.includes(q));li.hidden=!ok;if(ok)vis++});
+    sec.hidden=!vis;if(vis)any=true;
+  });
+  $('#empty').hidden=any;$('#emq').textContent=qEl.value.trim();
+}
+qEl.addEventListener('input',()=>{if(active!=='all')setChip('all');applyFilter()});
+chipsEl.addEventListener('click',e=>{
+  const b=e.target.closest('[data-chip]');if(!b)return;
+  qEl.value='';setChip(b.dataset.chip);applyFilter();
+  const top=catsEl.getBoundingClientRect().top;if(top<0||top>innerHeight*.7)catsEl.scrollIntoView({block:'start'});
+});
+
+/* carrito */
+let tt,drawerOpen=false,opener=null,loc=null;
+const F=id=>document.getElementById(id);
+function toast(m){const el=F('toast');el.textContent=m;el.classList.toggle('up',drawerOpen);el.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>el.classList.remove('on'),1900)}
+function calc(){let sub=0,n=0,kg=false;for(const[id,l]of Object.entries(cart)){const it=ITEMS[id];n+=l.q;if(it.kg)kg=true;else sub+=it.p*l.q}return{sub,n,kg}}
+const kgItems=()=>Object.keys(cart).map(id=>ITEMS[id]).filter(it=>it.kg);
+function totalTxt(forMsg){
+  const {sub}=calc(),kg=kgItems().map(it=>it.n.toLowerCase()).join(' y ');
+  if(!kg)return money(sub);
+  if(!sub)return forMsg?'según peso':'Según peso';
+  return money(sub)+' + '+kg+(forMsg?' según peso':'');
+}
+
+/* datos del pedido: modalidad, nombre, dirección, pago */
+const MODOS=[
+  ['domicilio','A domicilio','<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/><path d="M10 20v-5h4v5"/></svg>'],
+  ['recoger','Paso a recoger','<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg>'],
+  ['aqui','Comer aquí','<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v6a2 2 0 0 0 4 0V3M9 11v10M17 21V3c-1.9 1.3-3 3.8-3 7v3h3"/></svg>']
+];
+const MODO_MSG={domicilio:'A domicilio',recoger:'Paso a recogerlo al restaurante',aqui:'Para comer en el restaurante'};
+const PAGOS=Array.isArray(CONFIG.pagos)?CONFIG.pagos:[];
+const formEl=F('datForm'),modosEl=F('modos'),pagosEl=F('pagos');
+modosEl.innerHTML=MODOS.map(([v,n,ic])=>`<label class="opt"><input type="radio" name="modo" value="${v}"><span>${ic}${n}</span></label>`).join('');
+pagosEl.innerHTML=PAGOS.map(p=>`<label class="opt"><input type="radio" name="pago" value="${esc(p)}"><span>${esc(p)}</span></label>`).join('');
+if(!PAGOS.length){F('pagoT').hidden=true;pagosEl.hidden=true}
+const FIELDS={nombre:'cNombre',calle:'cCalle',colonia:'cColonia',ref:'cRef'};   // se recuerdan en este teléfono
+const SFIELDS={hora:'cHora',pers:'cPers',cambio:'cCambio',ind:'cInd'};           // solo mientras la pestaña siga abierta
+const radio=n=>{const r=formEl.querySelector(`input[name="${n}"]:checked`);return r?r.value:''};
+const setRadio=(n,v)=>formEl.querySelectorAll(`input[name="${n}"]`).forEach(r=>{r.checked=r.value===v});
+function loadClient(){
+  const c=store.get('mt-cliente-v1',{})||{},s=sess.get('mt-pedido-v1',{})||{};
+  for(const[k,id]of Object.entries(FIELDS))if(typeof c[k]==='string')F(id).value=c[k].slice(0,300);
+  for(const[k,id]of Object.entries(SFIELDS))if(typeof s[k]==='string')F(id).value=s[k].slice(0,300);
+  if(typeof c.modo==='string')setRadio('modo',c.modo);
+  if(typeof c.pago==='string')setRadio('pago',c.pago);
+}
+function saveClient(){
+  const c={modo:radio('modo'),pago:radio('pago')},s={};
+  for(const[k,id]of Object.entries(FIELDS))c[k]=F(id).value;
+  for(const[k,id]of Object.entries(SFIELDS))s[k]=F(id).value;
+  store.set('mt-cliente-v1',c);sess.set('mt-pedido-v1',s);
+}
+const val=id=>F(id).value.trim();
+function data(){
+  const p=parseInt(val('cPers'),10);
+  return {modo:radio('modo'),pago:radio('pago'),nombre:val('cNombre'),calle:val('cCalle'),colonia:val('cColonia'),ref:val('cRef'),hora:val('cHora'),pers:p>0&&p<=200?String(p):'',cambio:val('cCambio').replace(/\D/g,''),ind:val('cInd')};
+}
+const ERR={modo:['modos','eModo'],nombre:['cNombre','eNombre'],calle:['cCalle','eCalle'],colonia:['cColonia','eColonia']};
+function setErr(k,on){
+  const [fid,eid]=ERR[k],f=F(fid);
+  F(eid).hidden=!on;
+  (k==='modo'?f:f.closest('.fld')).classList.toggle('bad',on);
+  if(on){f.setAttribute('aria-invalid','true');f.setAttribute('aria-describedby',eid)}
+  else{f.removeAttribute('aria-invalid');f.removeAttribute('aria-describedby')}
+}
+function missing(d){
+  const m=[];
+  if(!d.modo)m.push('modo');
+  if(!d.nombre)m.push('nombre');
+  if(d.modo==='domicilio'){if(!d.calle)m.push('calle');if(!d.colonia)m.push('colonia')}
+  return m;
+}
+function validate(){
+  const m=missing(data());
+  Object.keys(ERR).forEach(k=>setErr(k,m.includes(k)));
+  if(!m.length)return true;
+  const k=m[0],el=k==='modo'?modosEl.querySelector('input'):F(ERR[k][0]);
+  (k==='modo'?modosEl:el.closest('.fld')).scrollIntoView({block:'center'});
+  el.focus({preventScroll:true});
+  return false;
+}
+const dineOnly=()=>Object.keys(cart).filter(id=>/para comer aqu[ií]/i.test(ITEMS[id].n));
+const altFor=it=>Object.values(ITEMS).find(x=>!x.off&&x.n.toLowerCase()===it.n.toLowerCase().replace(/para comer aqu[ií]/,'para llevar'));
+function updForm(){
+  const d=data();
+  F('boxDom').hidden=d.modo!=='domicilio';F('boxRec').hidden=d.modo!=='recoger';F('boxAqui').hidden=d.modo!=='aqui';
+  F('trfNote').hidden=!/transfer/i.test(d.pago);
+  F('boxCambio').hidden=!(d.modo==='domicilio'&&/efectivo/i.test(d.pago));
+  F('envNote').hidden=d.modo!=='domicilio';
+  const dine=dineOnly(),hint=!!d.modo&&d.modo!=='aqui'&&dine.length>0;
+  F('aquiHint').hidden=!hint;
+  if(hint){const it=ITEMS[dine[0]],alt=altFor(it);F('aquiTxt').textContent=`«${it.n}» es el precio para comer en el restaurante.`+(alt?` Para llevar es «${alt.n}», a ${money(alt.p)}.`:'');F('swapKilo').hidden=!alt}
+  const m=missing(d);
+  Object.keys(ERR).forEach(k=>{if(!F(ERR[k][1]).hidden&&!m.includes(k))setErr(k,false)});
+}
+function pagoTxt(d){
+  let p=d.pago;
+  if(/^efectivo$/i.test(p))p+=d.modo==='domicilio'?' al recibir':d.modo==='recoger'?' al recoger':'';
+  if(d.modo==='domicilio'&&/efectivo/i.test(d.pago)&&+d.cambio>0)p+=` (pago con ${money(+d.cambio)})`;
+  return p;
+}
+function message(){
+  const d=data(),L=['Hola, quiero hacer un pedido.','','*Pedido*'];
+  for(const[id,l]of Object.entries(cart)){
+    const it=ITEMS[id];
+    L.push(it.kg?`${l.q} x ${it.n} (según peso, ${money(it.p)} el kilo)`:`${l.q} x ${it.n}: ${money(it.p*l.q)}`);
+    if(l.note.trim())L.push(`   Nota: ${l.note.trim()}`);
+  }
+  L.push('',`*Total: ${totalTxt(true)}*`);
+  if(d.modo==='domicilio')L.push('Más el envío, que me confirman.');
+  const X=[];
+  if(d.modo)X.push(`*Entrega:* ${MODO_MSG[d.modo]}`);
+  if(d.nombre)X.push(`*Nombre:* ${d.nombre}`);
+  if(d.modo==='domicilio'){
+    if(d.calle)X.push(`*Dirección:* ${d.calle}`);
+    if(d.colonia)X.push(`*Colonia:* ${d.colonia}`);
+    if(d.ref)X.push(`*Referencias:* ${d.ref}`);
+    if(loc)X.push(`*Ubicación:* ${loc}`);
+  }
+  if(d.modo==='recoger'&&d.hora)X.push(`*Paso a las:* ${d.hora}`);
+  if(d.modo==='aqui'&&d.pers)X.push(`*Personas:* ${d.pers}`);
+  if(d.pago)X.push(`*Pago:* ${pagoTxt(d)}`);
+  if(d.ind)X.push(`*Indicaciones:* ${d.ind}`);
+  return L.concat(X.length?['',...X]:[]).join('\n');
+}
+
+const lineTotal=id=>ITEMS[id].kg?'Según peso':money(ITEMS[id].p*cart[id].q);
+let sig=null;const linesEl=F('lines');
+function renderLines(){
+  const ids=Object.keys(cart),s=ids.join(',');
+  if(s===sig){ids.forEach(id=>{const li=linesEl.querySelector(`[data-line="${id}"]`);li.querySelector('output').textContent=cart[id].q;li.querySelector('.lt').textContent=lineTotal(id)});return}
+  const hadFocus=linesEl.contains(document.activeElement);
+  sig=s;
+  linesEl.innerHTML=ids.map(id=>{const it=ITEMS[id];return `<li class="line" data-line="${id}">${it.img?`<img class="li" src="${imgSrc(it.img)}" alt="" width="56" height="56">`:`<span class="li ph0">${ANCHOR}</span>`}<div class="ln"><b>${it.n}</b><span>${it.kg?money(it.p)+' por kilo':money(it.p)+' c/u'}</span></div><b class="lt">${lineTotal(id)}</b><span class="step sm" role="group" aria-label="Cantidad de ${it.n}"><button type="button" data-dec="${id}" aria-label="Quitar uno">−</button><output>${cart[id].q}</output><button type="button" data-inc="${id}" aria-label="Agregar uno más">+</button></span><button type="button" class="rm" data-rm="${id}" aria-label="Quitar ${it.n} del pedido">Quitar</button><input class="note" type="text" maxlength="120" data-note="${id}" placeholder="Nota (opcional): sin cebolla…" aria-label="Nota para ${it.n}"></li>`}).join('');
+  linesEl.querySelectorAll('[data-note]').forEach(inp=>{inp.value=cart[inp.dataset.note].note||''});
+  if(hadFocus&&drawerOpen)F('dTitle').focus();
+}
+/* Los botones de WhatsApp solo llevan enlace cuando los datos están completos. Sin enlace, tocarlos
+   muestra lo que falta. Así funciona igual en el navegador y dentro de Claude, que abre los enlaces
+   por su cuenta y no espera a que la página revise los datos. */
+function setLink(a,url){
+  if(url){a.href=url;a.removeAttribute('role');a.removeAttribute('tabindex')}
+  else{a.removeAttribute('href');a.setAttribute('role','button');a.tabIndex=0}
+}
+const onKeyNoLink=(a,fn)=>a.addEventListener('keydown',e=>{if(!a.hasAttribute('href')&&(e.key==='Enter'||e.key===' ')){e.preventDefault();fn()}});
+function updSend(){
+  const ok=calc().n>0&&!missing(data()).length,m=ok?message():'';
+  setLink(F('send'),ok?waLink(m):'');
+  if(ok&&!F('manual').hidden)F('msgText').value=m;
+}
+function updTotals(){
+  const {n}=calc(),txt=totalTxt(false),kgs=kgItems();
+  F('cartN').textContent=n;F('barN').textContent=n;F('barT').textContent=txt;
+  F('openCart').setAttribute('aria-label',n?`Ver mi pedido: ${n} ${n===1?'platillo':'platillos'}`:'Ver mi pedido (vacío)');
+  F('bar').hidden=!n||drawerOpen;document.body.classList.toggle('has-bar',n>0);
+  F('grand').textContent=txt;
+  F('kgNote').hidden=!kgs.length;F('kgNote').textContent=kgs.map(it=>`${it.n}: se cobra según el peso de la pieza (${money(it.p)} por kilo).`).join(' ');
+  F('emptyCart').hidden=n>0;F('sendBox').hidden=!n;F('orderBox').hidden=!n;
+  updForm();updSend();
+}
+function setQty(id,q){
+  q=Math.max(0,Math.min(99,q));
+  if(q)cart[id]={q,note:cart[id]?cart[id].note:''};else delete cart[id];
+  saveCart();updCtl(id);renderLines();updTotals();
+}
+linesEl.addEventListener('input',e=>{const id=e.target.dataset.note;if(id&&cart[id]){cart[id].note=e.target.value.slice(0,120);saveCart();updSend()}});
+
+/* cajón del pedido: mientras está abierto, el resto de la página queda inactivo (inert) */
+const behind=()=>[...document.body.children].filter(el=>!['drawer','scrim','toast'].includes(el.id)&&!/^(SCRIPT|STYLE|NOSCRIPT)$/.test(el.tagName));
+function openDrawer(){
+  opener=document.activeElement;drawerOpen=true;F('toast').classList.remove('on');
+  F('drawer').hidden=false;F('scrim').hidden=false;document.documentElement.style.overflow='hidden';
+  behind().forEach(el=>{el.inert=true});
+  F('fallback').hidden=true;F('manual').hidden=true;renderLines();updTotals();F('dBody').scrollTop=0;F('dClose').focus();
+}
+function closeDrawer(){
+  drawerOpen=false;F('drawer').hidden=true;F('scrim').hidden=true;document.documentElement.style.overflow='';
+  behind().forEach(el=>{el.inert=false});
+  resetClear();updTotals();if(opener&&opener.focus&&document.contains(opener))opener.focus();
+}
+const goMenu=()=>{if(drawerOpen)closeDrawer();F('menu').scrollIntoView()};
+async function copyText(t){
+  try{await navigator.clipboard.writeText(t);return true}catch(e){}
+  try{const ta=document.createElement('textarea');ta.value=t;ta.setAttribute('readonly','');ta.style.cssText='position:fixed;top:0;left:0;opacity:0';document.body.append(ta);ta.select();const ok=document.execCommand('copy');ta.remove();return ok}catch(e){return false}
+}
+document.addEventListener('click',e=>{
+  const t=e.target.closest('[data-add],[data-inc],[data-dec],[data-rm],[data-go-menu]');if(!t)return;
+  const d=t.dataset;
+  if(d.add){setQty(d.add,1);toast('Agregado: '+ITEMS[d.add].n)}
+  else if(d.inc)setQty(d.inc,(cart[d.inc]?cart[d.inc].q:0)+1);
+  else if(d.dec)setQty(d.dec,(cart[d.dec]?cart[d.dec].q:0)-1);
+  else if(d.rm)setQty(d.rm,0);
+  else if('goMenu' in d)goMenu();
+});
+F('openCart').addEventListener('click',openDrawer);
+F('bar').addEventListener('click',openDrawer);
+F('orderNow').addEventListener('click',()=>{if(!CONFIG.pedidos){goMenu();return}if(calc().n)openDrawer();else{goMenu();toast('Elige tus platillos y toca “Agregar”')}});
+F('dClose').addEventListener('click',closeDrawer);F('scrim').addEventListener('click',closeDrawer);
+F('dMore').addEventListener('click',goMenu);
+
+/* "Vaciar" pide un segundo toque para no borrar el pedido por accidente */
+let clrT=null;
+function resetClear(){clearTimeout(clrT);clrT=null;const b=F('clear');b.textContent='Vaciar';b.classList.remove('warn')}
+F('clear').addEventListener('click',e=>{
+  const b=e.currentTarget;
+  if(!clrT){b.textContent='Sí, vaciar';b.classList.add('warn');clrT=setTimeout(resetClear,4000);return}
+  resetClear();
+  const ids=Object.keys(cart);cart={};saveCart();ids.forEach(updCtl);renderLines();updTotals();closeDrawer();toast('Tu pedido quedó vacío');
+});
+
+let fbt;
+F('send').addEventListener('click',e=>{
+  if(!e.currentTarget.hasAttribute('href')||!validate()){e.preventDefault();validate();return}
+  clearTimeout(fbt);fbt=setTimeout(()=>{if(document.visibilityState==='visible'&&drawerOpen)F('fallback').hidden=false},1800);
+});
+onKeyNoLink(F('send'),validate);
+async function copyOrder(b){
+  if(!validate())return;
+  const m=message(),ok=await copyText(m);
+  F('manual').hidden=ok;clearTimeout(b._t);b.textContent='Copiar pedido';
+  if(ok){b.textContent='¡Copiado! Pégalo en WhatsApp';b._t=setTimeout(()=>{b.textContent='Copiar pedido'},2600);return}
+  const ta=F('msgText');ta.value=m;
+  ta.scrollIntoView({block:'center'});ta.focus({preventScroll:true});ta.select();
+}
+F('copy').addEventListener('click',e=>copyOrder(e.currentTarget));
+F('fbCopy').addEventListener('click',e=>copyOrder(e.currentTarget));
+const onForm=e=>{
+  if(e&&e.target&&e.target.id==='cCambio'){const c=e.target;if(/\D/.test(c.value))c.value=c.value.replace(/\D/g,'')}
+  saveClient();updForm();updSend();
+};
+formEl.addEventListener('input',onForm);formEl.addEventListener('change',onForm);
+formEl.addEventListener('submit',e=>e.preventDefault());
+F('swapKilo').addEventListener('click',()=>{
+  dineOnly().forEach(id=>{
+    const alt=altFor(ITEMS[id]);if(!alt)return;
+    const l=cart[id];delete cart[id];
+    cart[alt.id]={q:Math.min(99,(cart[alt.id]?cart[alt.id].q:0)+l.q),note:(cart[alt.id]&&cart[alt.id].note)||l.note};
+    updCtl(id);updCtl(alt.id);
+  });
+  saveCart();renderLines();updTotals();F('dTitle').focus();toast('Listo: cambiamos al precio para llevar');
+});
+
+/* ubicación (opcional): solo se usa para el mensaje, no se guarda */
+const pol=document.permissionsPolicy||document.featurePolicy;
+const geoOK=!!navigator.geolocation&&window.isSecureContext!==false&&!(pol&&pol.allowsFeature&&!pol.allowsFeature('geolocation'));
+F('locBtn').closest('.loc').hidden=!geoOK;
+let locBusy=false;
+function setLoc(v,msg){loc=v;F('locMsg').textContent=msg;F('locDel').hidden=!v;F('locLbl').textContent=v?'Actualizar mi ubicación':'Compartir mi ubicación';updSend()}
+F('locBtn').addEventListener('click',()=>{
+  if(locBusy)return;locBusy=true;F('locMsg').textContent='Buscando tu ubicación…';
+  navigator.geolocation.getCurrentPosition(p=>{
+    locBusy=false;const c=p.coords;
+    setLoc(`https://maps.google.com/?q=${c.latitude.toFixed(6)},${c.longitude.toFixed(6)}`,'Listo: tu ubicación va en el mensaje del pedido.'+(c.accuracy>300?' Es aproximada, así que revisa que tu dirección esté completa.':''));
+  },err=>{
+    locBusy=false;
+    setLoc(loc,err&&err.code===1?'No diste permiso para ver tu ubicación. No pasa nada: con tu dirección y referencias llegamos.':'No pudimos obtener tu ubicación. Con tu dirección y referencias llegamos.');
+  },{enableHighAccuracy:true,timeout:15000,maximumAge:60000});
+});
+F('locDel').addEventListener('click',()=>{setLoc(null,'Quitamos tu ubicación del mensaje.');F('locBtn').focus()});
+
+document.addEventListener('keydown',e=>{
+  if(!drawerOpen)return;
+  if(e.key==='Escape'){closeDrawer();return}
+  if(e.key!=='Tab')return;
+  const f=[...F('drawer').querySelectorAll('a[href],button,input,textarea,[tabindex]:not([tabindex="-1"])')].filter(el=>!el.disabled&&el.getClientRects().length&&!(el.type==='radio'&&!el.checked&&el.form&&el.form.querySelector(`input[name="${el.name}"]:checked`)));
+  if(!f.length)return;
+  const first=f[0],last=f[f.length-1],a=document.activeElement;
+  if(!F('drawer').contains(a)){e.preventDefault();first.focus()}
+  else if(e.shiftKey&&a===first){e.preventDefault();last.focus()}
+  else if(!e.shiftKey&&a===last){e.preventDefault();first.focus()}
+});
+
+/* si el pedido cambia en otra pestaña, esta se actualiza */
+addEventListener('storage',e=>{
+  if(!CONFIG.pedidos||(e.key!==null&&e.key!=='mt-cart-v1'))return;
+  let c;try{c=JSON.parse(e.newValue||'{}')}catch(x){c={}}
+  const old=Object.keys(cart);cart=cleanCart(c);
+  new Set([...old,...Object.keys(cart)]).forEach(updCtl);renderLines();updTotals();
+});
+
+/* opinión */
+const starsEl=$('#stars');let rate=0;
+starsEl.innerHTML=[1,2,3,4,5].map(i=>`<button type="button" class="st" data-r="${i}" aria-label="${i} de 5 estrellas" aria-pressed="false">★</button>`).join('');
+function opMsg(){const t=$('#opText').value.trim(),n=$('#opName').value.trim();return ['*Opinión para Mariscos Torres Suc. Caudillos*',rate?`Calificación: ${'★'.repeat(rate)}${'☆'.repeat(5-rate)} (${rate} de 5)`:'',n?`De: ${n}`:'',t].filter(Boolean).join('\n')}
+function updOp(){const t=$('#opText').value.trim();setLink($('#opSend'),t?waLink(opMsg()):'');if(t)$('#opErr').hidden=true}
+starsEl.addEventListener('click',e=>{const b=e.target.closest('[data-r]');if(!b)return;rate=+b.dataset.r;starsEl.querySelectorAll('.st').forEach(s=>s.setAttribute('aria-pressed',String(+s.dataset.r<=rate)));updOp()});
+$('#opForm').addEventListener('input',updOp);
+$('#opForm').addEventListener('submit',e=>e.preventDefault());
+const opMissing=()=>{$('#opErr').hidden=false;$('#opText').focus()};
+$('#opSend').addEventListener('click',e=>{if(!e.currentTarget.hasAttribute('href')||!$('#opText').value.trim()){e.preventDefault();opMissing()}});
+onKeyNoLink($('#opSend'),opMissing);
+
+/* descargar la página: solo dentro de Claude (permiso "downloads"); en el sitio publicado no aparece */
+(async()=>{
+  if(!window.claude||typeof window.claude.use!=='function')return;
+  let dl=null;try{dl=await window.claude.use('downloads')}catch(e){}
+  if(!dl)return;
+  let file=null;
+  try{const r=await fetch('descargas/mariscos-torres.html');if(r.ok)file=await r.blob()}catch(e){}
+  if(!file||!file.size)return;
+  const btn=F('dlBtn'),msg=F('dlMsg'),say=t=>{msg.textContent=t;msg.hidden=!t};
+  F('dlBar').hidden=false;
+  btn.addEventListener('click',async()=>{
+    say('');
+    try{await dl.save({filename:'mariscos-torres.html',data:file});say('Listo: se guardó mariscos-torres.html. Se abre con cualquier navegador, sin Claude.')}
+    catch(e){
+      const c=e&&e.code;
+      if(c==='declined')say('No se descargó. Toca el botón otra vez cuando quieras.');
+      else if(c==='rate_limited')say('Espera un momento y vuelve a tocar el botón.');
+      else if(c==='host_unavailable')say('Esta app no puede guardar archivos: abre esta página en un navegador o en una computadora.');
+      else{say('Aquí no se puede descargar.');btn.hidden=true}
+    }
+  });
+})();
+
+if(CONFIG.horario)$('#hor').textContent=CONFIG.horario;
+if(!CONFIG.pedidos){$('#closedNote').hidden=false;$('#openCart').hidden=true}
+document.querySelectorAll('.waNum').forEach(el=>{el.textContent=CONFIG.wa.slice(-10).replace(/(\d{3})(\d{3})(\d{4})/,'$1 $2 $3')});
+loadClient();renderLines();applyFilter();updOp();updTotals();
+window.MT_OK=true;
+}
+</script>
+<script>/* Si el teléfono no pudo correr la página, se esconden el carrito y los botones que no servirían, y se avisa cómo pedir. */
+if(!window.MT_OK){document.documentElement.className+=' nojs-mode'}</script>
+</body>
+</html>

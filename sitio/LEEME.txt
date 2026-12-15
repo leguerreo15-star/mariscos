@@ -1,0 +1,99 @@
+MARISCOS TORRES SUC. CAUDILLOS - SITIO WEB
+==========================================
+
+QUÉ HAY EN ESTA CARPETA
+- index.html ... la página completa: menú, carrito y pedidos por WhatsApp.
+- img/ ......... las fotos del restaurante y de los platillos.
+- LEEME.txt .... estas instrucciones.
+
+Para verla en tu computadora: abre index.html con doble clic (Chrome, Edge o Safari).
+
+
+CÓMO FUNCIONA UN PEDIDO
+1. El cliente agrega platillos. El pedido se guarda en su teléfono aunque cierre o recargue la página.
+2. Elige "A domicilio", "Paso a recoger" o "Comer aquí" y escribe su nombre
+   (y su calle y colonia si es a domicilio). La forma de pago y las indicaciones son opcionales.
+3. Toca "Enviar pedido por WhatsApp": se abre WhatsApp con el pedido ya escrito
+   para el número del restaurante, y el cliente solo toca enviar.
+
+Importante: la página NO cobra y NO guarda pedidos en un servidor. El pedido llega
+como mensaje de WhatsApp, y el costo de envío se confirma en ese chat.
+
+
+CÓMO PUBLICARLA EN INTERNET (gratis)
+Ya está publicada con GitHub Pages en:
+  https://leguerreo15-star.github.io/67/sitio/
+Abre en cualquier teléfono, también en iPhone, y no depende de Claude.
+Cada cambio que se sube al repositorio de GitHub se publica solo en uno o dos minutos.
+Si algún día la quieres en otra dirección:
+Opción 1, Netlify Drop (la más fácil):
+  1. Entra a https://app.netlify.com/drop
+  2. Arrastra esta carpeta completa (mariscos-torres-sitio) a la página.
+  3. Te da una dirección tipo https://algo.netlify.app. Crea una cuenta gratis
+     para conservarla y ponerle un nombre, por ejemplo mariscostorres.netlify.app
+Opción 2, GitHub Pages: sube index.html y la carpeta img a un repositorio
+  y actívalo en Settings > Pages.
+Sirve cualquier hosting de archivos estáticos: no necesita base de datos ni PHP.
+Para que funcione "Compartir mi ubicación", la página debe abrirse con https://
+(Netlify y GitHub Pages ya lo tienen).
+
+
+CÓMO CAMBIAR LOS DATOS
+Abre index.html con el Bloc de notas o con VS Code y busca la palabra CONFIGURACIÓN
+(está cerca del final del archivo):
+
+  wa:      número de WhatsApp que recibe los pedidos, con 521 adelante.
+           Ejemplo: '5214492232765'
+  horario: el horario entre comillas, ejemplo: 'Lunes a domingo, 10:00 a 18:00'.
+           Si lo dejas vacío (''), la página dice "Pregúntanos por WhatsApp o llámanos".
+  pedidos: true = se aceptan pedidos. false = solo se ve el menú (por ejemplo, en días de descanso).
+  pagos:   las formas de pago que se le ofrecen al cliente.
+           Ejemplo: ['Efectivo','Transferencia','Tarjeta']  (pon Tarjeta solo si tienen terminal).
+
+Guarda el archivo y vuelve a subir la carpeta.
+
+
+PRECIOS Y PLATILLOS
+Busca  const RAW=[  . Cada platillo es así:
+  ['s5','camarones','Camarones a la diabla','',160],
+    id   categoría    nombre                 descripción   precio
+- Para cambiar un precio, cambia solo el número.
+- Para agregar un platillo, copia una línea y cámbiale el id (que no se repita), el nombre y el precio.
+- Para ponerle foto: guarda la foto en img/ (ejemplo img/camarones.jpg) y escribe el nombre
+  sin .jpg en la sexta posición, como en la línea del Tostiaguachile.
+- Si se cobra por kilo, pon 'kg' en la séptima posición, como en la línea de la Mojarra.
+- Las categorías están en  const CATS=[  , justo arriba.
+Ojo: más arriba en el archivo hay una copia del menú escrita en HTML (sirve para Google y para
+celulares sin JavaScript). La página la reemplaza sola al abrir; los cambios hazlos en RAW.
+
+PLATILLOS AGOTADOS
+Busca  const OFF=[]  y escribe los id agotados, por ejemplo:  const OFF=['p3','s6'];
+Se verán como "Agotado hoy" y no se podrán pedir.
+
+PLATILLOS DESTACADOS ("Desde nuestra cocina")
+Busca  const FAV=  . Son 4 id de platillos con foto.
+
+
+DATOS QUE HAY QUE CONFIRMAR ANTES DE PUBLICAR
+- Teléfono y WhatsApp: la página muestra el teléfono 449 624 1941 (el de su anuncio y su Facebook)
+  y el WhatsApp 449 223 2765. Si alguno no es correcto, búscalo y cámbialo en todo el archivo.
+- Facebook: el enlace hace una búsqueda en Facebook. Si tienen la dirección exacta de su página
+  (facebook.com/...), busca  facebook.com/search  y reemplaza ese enlace.
+- Horario: no lo pusimos porque no lo tenemos; escríbelo en CONFIGURACIÓN.
+- Vista previa al compartir el enlace: la foto ya apunta a la página de GitHub Pages
+    <meta property="og:image" content="https://leguerreo15-star.github.io/67/sitio/img/mojarras.jpg">
+  Si la publicas en otra dirección, cambia esa línea por la dirección nueva de la foto.
+
+
+ARCHIVOS PARA MANDAR (se abren sin Claude y sin instalar nada)
+- mariscos-torres.html  <- el recomendado.
+  La página completa en un solo archivo, con fotos y letras incluidas.
+  Se abre con doble clic en Chrome, Edge o Safari, aunque no haya internet.
+  En computadora, y en Android abriéndolo con Chrome, se puede armar el pedido y mandarlo
+  por WhatsApp. En la vista previa del iPhone se ve la página, pero sin carrito.
+- mariscos-torres.mht  ("página web, archivo único").
+  Copia solo para ver: Chrome y Edge no dejan usar el carrito en estos archivos.
+  Se abre en Chrome o Edge de computadora; en iPhone y en casi todos los Android no abre.
+Para que cualquiera la abra desde su celular con todo funcionando, también en iPhone,
+manda mejor el enlace:  https://leguerreo15-star.github.io/67/sitio/
+Para hacer cambios, usa siempre esta carpeta.
